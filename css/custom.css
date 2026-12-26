@@ -33,3 +33,21 @@ figure.leadfloat figcaption { font-family:inherit; font-size:.7rem; font-weight:
 .markdown p, .content p { overflow:visible; }
 
 @media (max-width:720px) { .book-columns > ul { display:block; } .post-thumb { width:42vw; } figure.leadfloat { float:none; width:100%; margin:0 0 1rem 0; padding:0; } }
+
+/* Restore Hugo Book v0.15 desktop layout */
+@media screen and (min-width: 56.01rem) {
+  .book-page {
+    max-width: none;
+    margin-inline: 0;
+  }
+
+  .book-page:last-child,
+  .book-toc:last-child {
+    margin-inline-end: 0;
+  }
+
+  .book-brand img {
+    height: 1.5em;
+    width: 1.5em;
+  }
+}
